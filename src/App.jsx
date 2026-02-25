@@ -7,6 +7,12 @@ import Cart from './Cart'
 import Products from './Products'
 import { useDispatch } from 'react-redux'
 import { clearCart } from './redux/slice'
+<<<<<<< HEAD
+=======
+import { BrowserRouter, Route, Routes } from 'react-router'
+import CartPage from './CartPage'
+import HomePage from './HomePage'
+>>>>>>> a20c2f4 (Added item's quantity, Subtotal feature, created home page)
 
 function App() {
 
@@ -15,8 +21,19 @@ function App() {
   return (
     <>
       <Header/>
+<<<<<<< HEAD
       {/* <button className='clear-cart' onClick={()=>dispatch(clearCart())}>Clear</button> */}
       <Products/>
+=======
+
+      <Routes>
+        <Route path='/' element={<HomePage/>}/>
+        <Route path="/products" element={<Products/>}/>
+        <Route path="/cart" element={<CartPage/>}/>
+      </Routes>
+      
+      </BrowserRouter>
+>>>>>>> a20c2f4 (Added item's quantity, Subtotal feature, created home page)
     </>
   )
 }

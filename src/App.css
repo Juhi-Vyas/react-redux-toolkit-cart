@@ -16,6 +16,8 @@ header {
   background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
   color: white;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  background: rgba(20, 20, 20, 0.85);
   /* backdrop-filter: blur(10px); */
   /* background: white;
   color: #111; */
@@ -168,3 +170,231 @@ button {
   cursor: not-allowed;
   opacity: 0.7;
 }
+<<<<<<< HEAD
+=======
+
+
+/* CART PAGE */
+
+/* Page Background */
+body {
+  background: #eaeded;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main Wrapper */
+.cart-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+}
+
+/* Title */
+.cart-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+
+/* Cart Container */
+.cart-container {
+  border-top: 1px solid #ddd;
+}
+
+/* Cart Item */
+.cart-item {
+  display: grid;
+  grid-template-columns: 160px 1fr auto;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #ddd;
+  align-items: start;
+}
+
+/* Image */
+.cart-image {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+/* Info Section */
+.cart-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-name {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.stock {
+  color: #007600;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Quantity Box */
+.quantity-box {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: #f8f9fa;
+  width: fit-content;        
+  gap: 6px;                  
+  padding: 4px 6px;  
+}
+
+.quantity-box button {
+  background: #f0f2f2;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  width: 32px;          
+  height: 32px;         
+  font-size: 14px;     
+  transition: 0.2s ease;
+    border-radius: 4px;
+
+}
+
+.quantity-box button:hover {
+  background: #e2e6e8;
+}
+
+.quantity-box span {
+  padding: 0 15px;
+  font-size: 15px;
+    min-width: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Price */
+.cart-price {
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Summary */
+.cart-summary {
+  text-align: right;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+
+/* HomePage CSS */
+
+/* Page Background */
+.home {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background: linear-gradient(to right, #1f2937, #111827);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #d1d5db;
+}
+
+.hero-btn {
+  padding: 12px 28px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #2563eb;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  background: #f9fafb;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.preview {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.preview-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.preview-card {
+  background: white;
+  width: 200px;
+  height: 220px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.preview-card:hover {
+  transform: translateY(-8px);
+}
+>>>>>>> a20c2f4 (Added item's quantity, Subtotal feature, created home page)
