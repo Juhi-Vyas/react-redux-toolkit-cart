@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-// import "./HomePage.css";
+import "./App.css";
 
 function HomePage() {
   return (
